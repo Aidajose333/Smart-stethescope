@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "name": "Administrator",
+    "password": "admin123",
+    "role": "admin"
+  },
+  "dominic": {
+    "name": "dominic",
+    "password": "12345678",
+    "role": "user",
+    "active": true
+  },
+  "godwin": {
+    "name": "godwin",
+    "password": "godwin123",
+    "role": "user",
+    "active": true
+  },
+  "noella": {
+    "name": "noella",
+    "password": "noella123",
+    "role": "user",
+    "active": true
+  }
+}
